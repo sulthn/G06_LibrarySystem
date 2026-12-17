@@ -9,12 +9,13 @@ G6
 | Sulthan Naufalino Yahya | 2606780062 |
 | Advait Shinde | 2606818742 |
 
-
 A text-menu application for a small library. It adds books, registers members, lends and returns books, searches the collection, and reports overdue loans with fines.
 
 - Loan period: 7 days
 - Loan limit: 3 books per member
 - Late fine: Rp2,000 per day
+
+Repo link: https://github.com/sulthn/G06_LibrarySystem
 
 ## Running
 
